@@ -1,0 +1,34 @@
+# Novedades de Rusty Finder
+
+La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
+
+## 1.3.6-beta.5 · 30 de diciembre de 2026
+
+Las carpetas se despliegan y se pliegan como en el Finder.
+
+- Al plegar una carpeta, las filas suben a su sitio en vez de bajar.
+- Si GitHub pide esperar al buscar actualizaciones, ya no sale como error.
+
+## 1.3.6-beta.4 · 30 de diciembre de 2026
+
+Animaciones como macOS o instantáneas.
+
+- Ajustes › Apariencia › Animaciones: «Como macOS» o «Instantáneas».
+- Al desplegar una carpeta en la lista, la flecha gira y las filas salen deslizándose.
+- Vista rápida se abre con zoom desde el icono del archivo.
+- Al duplicar, la copia se llama «archivo copia», como en el Finder.
+
+## 1.3.6-beta.3 · 30 de diciembre de 2026
+
+Ajustes mucho más simples, como el Finder.
+
+- Ajustes pasa de 32 páginas a 7 secciones; lo quitado se comporta como el Finder.
+- La ventana se abre ya con sus archivos, sin parpadeo.
+- La versión descargada también se instala al cerrar la app.
+
+## 1.3.6-beta.2 · 30 de diciembre de 2026
+
+Primera versión de Rusty Finder que se actualiza desde este repositorio.
+
+- Busca versiones nuevas, las descarga, comprueba que llegan enteras y se cambia al reiniciar.
+- Sin enlaces al proyecto original: ni estrellas, ni donaciones, ni sus actualizaciones.
