@@ -2,6 +2,17 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.6 · 30 de diciembre de 2026
+
+Ferry: ver los archivos de tus equipos y encenderlos o apagarlos.
+
+- Desde la barra lateral abres los archivos de tu PC como una carpeta más y copias lo que quieras.
+- Al pasar el ratón por un equipo: Encender, Dormir, Reiniciar y Apagar, con confirmación.
+- Ajustes › Ferry: dos interruptores, apagados de serie, para dejar ver tus archivos y apagar este Mac desde tus equipos de confianza.
+- Si te piden apagar este Mac, tienes 10 segundos para cancelarlo.
+- Las novedades de cada versión se leen dentro de la app, y salen solas una vez después de actualizar.
+- Buscar actualizaciones ya no choca con el límite de consultas de GitHub.
+
 ## 1.3.6-beta.5 · 30 de diciembre de 2026
 
 Las carpetas se despliegan y se pliegan como en el Finder.
