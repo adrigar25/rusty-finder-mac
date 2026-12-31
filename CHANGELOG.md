@@ -2,6 +2,16 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.23
+
+Zoom, grupos y vista previa, como en el Finder.
+
+- **Zoom** (⌘+, ⌘−, pellizcar, o ⌘ y la rueda): la lista tiene dos tamaños; los iconos, 21, de 16 a 512 puntos; y la galería, siete para su tira de miniaturas. En columnas no hay zoom. Ya no cambia de vista al llegar al final.
+- **Agrupar por** tiene las mismas opciones que el Finder y en el mismo orden: nada, nombre, clase, aplicación, última apertura, inclusión, modificación, creación, tamaño y etiquetas. Funciona en todas las vistas, también en columnas.
+- **La vista previa de la derecha** se ensancha arrastrando su borde en todas las vistas. En columnas y en galería no se podía.
+- **La galería** se abre con el primer archivo ya elegido.
+- **Las columnas** se ensanchan arrastrando su borde. Con ⌥ cambian todas, y con doble clic se ajustan al nombre más largo.
+
 ## 1.3.6-beta.22
 
 - El cursor se queda normal, sin la mano, encima de las flechas: las de las carpetas que se despliegan en la lista, los grupos, las secciones de la barra lateral y los menús desplegables.
