@@ -2,6 +2,13 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.11 · 31 de diciembre de 2026
+
+Ferry desde fuera de casa.
+
+- Ajustes › Ferry › Usar desde fuera de casa: abre tu ordenador en Ferry desde cualquier red, por tu red de Tailscale, y ve, copia y previsualiza sus archivos como en casa.
+- Emparejar dispositivos es más seguro: el código ya no se puede falsear desde en medio, y solo te pueden pedir emparejarse mientras te ven todos. Para emparejar uno nuevo, los dos necesitan esta versión; los que ya tienes siguen igual.
+
 ## 1.3.6-beta.10 · 31 de diciembre de 2026
 
 Encender tu PC desde fuera de casa.
