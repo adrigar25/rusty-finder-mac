@@ -2,6 +2,14 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.15 · 31 de diciembre de 2026
+
+Volver a emparejar y estado de los equipos al día.
+
+- Si olvidas un equipo, sigue en la lista mientras esté cerca y puedes volver a emparejarlo, aunque él todavía te tenga como de confianza. El código sale en los dos.
+- Si el otro equipo te olvida, lo dice y ofrece emparejar. Si no acepta el emparejamiento, también lo dice.
+- «Conectado» se ve a la vez en los dos equipos, y desaparece en cuanto el otro cierra la app o deja de contestar.
+
 ## 1.3.6-beta.14 · 31 de diciembre de 2026
 
 Una página para Ferry y otra para cada equipo.
