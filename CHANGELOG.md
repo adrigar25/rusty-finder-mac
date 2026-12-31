@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.20
+
+- «Enviar con AirDrop…», en el menú del clic derecho, tiene el logo de AirDrop. Antes salía un hueco.
+
 ## 1.3.6-beta.19
 
 La puerta de casa, a la vista.
