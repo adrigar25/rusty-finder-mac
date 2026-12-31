@@ -2,6 +2,18 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.17 · 31 de diciembre de 2026
+
+Portapapeles compartido fuera de Rusty Finder.
+
+- Los archivos y carpetas que copias en otro equipo se preparan para pegarlos en el escritorio, el Finder de Apple y las demás apps hasta 1 GB (antes 200 MB). Fuera de casa, hasta 50 MB (antes 20 MB).
+- Si tardan en llegar, un aviso enseña el progreso y se puede cancelar.
+- Si no caben, lo dice. En ese caso se siguen pudiendo pegar en Rusty Finder.
+- Al copiar carpetas de otro equipo, la barra enseña lo que lleva del total, en vez de estar siempre al 100 %.
+- Si lo que copias de otro equipo no cabe en el Mac, se para y te dice cuánto ocupa y cuánto queda libre.
+- La barra de ruta de abajo enseña el equipo, el disco y las carpetas, sin direcciones internas.
+- El portapapeles sigue funcionando a su ritmo con Rusty Finder en segundo plano o sin ventanas.
+
 ## 1.3.6-beta.16 · 31 de diciembre de 2026
 
 - Un equipo que entra en este Mac desde fuera de casa se queda como «Conectado» mientras está dentro, sin aparecer y desaparecer a ratos.
