@@ -2,6 +2,15 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.13 · 31 de diciembre de 2026
+
+Tus repositorios de GitHub, en la barra lateral.
+
+- GitHub en la barra lateral: tus repositorios con buscador, si son privados o públicos y cuándo cambiaron por última vez.
+- Si el repositorio ya está en el Mac, se abre su carpeta. Si no, se descarga con un botón y se ve cuánto lleva. También se abre en la web.
+- Ajustes › GitHub: conectar, cambiar y quitar cuentas, la carpeta donde se descargan y si sale en la barra lateral.
+- Usa GitHub CLI, el programa oficial de GitHub, que guarda la sesión. Rusty Finder no ve tu contraseña, y cambiar de cuenta aquí no cambia la de la Terminal.
+
 ## 1.3.6-beta.12 · 31 de diciembre de 2026
 
 Vista previa y arrastre de los archivos de tu PC, y el puntero de mano en todo lo que se pulsa.
