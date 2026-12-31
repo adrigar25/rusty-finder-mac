@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.16 · 31 de diciembre de 2026
+
+- Un equipo que entra en este Mac desde fuera de casa se queda como «Conectado» mientras está dentro, sin aparecer y desaparecer a ratos.
+
 ## 1.3.6-beta.15 · 31 de diciembre de 2026
 
 Volver a emparejar y estado de los equipos al día.
