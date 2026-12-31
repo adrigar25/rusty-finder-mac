@@ -2,6 +2,12 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.7 · 31 de diciembre de 2026
+
+Los discos de tu PC se ven como discos.
+
+- Al abrir tu PC con Ferry, cada unidad sale con icono de disco y su nombre, como en Windows: «Windows (C:)».
+
 ## 1.3.6-beta.6 · 30 de diciembre de 2026
 
 Ferry: ver los archivos de tus equipos y encenderlos o apagarlos.
