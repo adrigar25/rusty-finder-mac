@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.21
+
+- «Enviar con Ferry» y «Compartir» enseñan el punto de conexión de cada equipo. En «Enviar con Ferry» salen también tus equipos emparejados sin conexión, con el punto gris y sin poder elegirlos.
+
 ## 1.3.6-beta.20
 
 - «Enviar con AirDrop…», en el menú del clic derecho, tiene el logo de AirDrop. Antes salía un hueco.
