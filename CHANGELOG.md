@@ -2,6 +2,13 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.10 · 31 de diciembre de 2026
+
+Encender tu PC desde fuera de casa.
+
+- Ajustes › Ferry › Encender desde fuera de casa: el botón Encender también va por tu red de Tailscale, sin abrir la app de Tailscale. La primera vez inicias sesión en el navegador.
+- En la vista de columnas, los archivos de las columnas de los lados también se pueden arrastrar al escritorio o a otra app.
+
 ## 1.3.6-beta.9 · 31 de diciembre de 2026
 
 Portapapeles compartido con tu PC, y la vista previa de sus archivos a la primera.
