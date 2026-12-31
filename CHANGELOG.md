@@ -2,6 +2,15 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.8 · 31 de diciembre de 2026
+
+Archivos de tu PC con vista previa, y abrir carpetas con un clic.
+
+- Los discos de tu PC salen con un icono de disco sin la manzana, y la letra una sola vez: «Disco (C:)».
+- Con la barra espaciadora ves un archivo de tu PC, como uno de este Mac.
+- Las fotos de tu PC muestran su miniatura; van saliendo poco a poco.
+- Ajustes › Archivos › Abrir con un clic: nunca, solo carpetas y discos, o todo.
+
 ## 1.3.6-beta.7 · 31 de diciembre de 2026
 
 Los discos de tu PC se ven como discos.
