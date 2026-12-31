@@ -2,6 +2,22 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.12 · 31 de diciembre de 2026
+
+Vista previa y arrastre de los archivos de tu PC, y el puntero de mano en todo lo que se pulsa.
+
+- Espacio sobre un archivo de tu PC enseña al momento cuánto lleva cargado. Si no se puede ver, dice por qué. Espacio o Esc lo cancelan.
+- Los archivos y carpetas de tu PC se pueden soltar en la barra lateral y en las pestañas, también desde las columnas de los lados.
+- Al desplegar una carpeta en la lista, las filas salen con la animación del propio macOS.
+- Con «Usar desde fuera de casa», tu PC también podrá abrir este Mac cuando esté en otra red. En el PC hace falta la próxima versión de Rusty Explorer.
+- Portapapeles compartido: «Pegar» del clic derecho ya funciona con lo copiado en el PC. Los archivos y carpetas también se pegan en el escritorio, Mail y otras apps, hasta 200 MB en casa y 20 MB fuera. Lo más grande, solo en Rusty Finder.
+- Portapapeles compartido: lo que copia un gestor de contraseñas no se envía.
+- Al pasar por un disco de la barra lateral sale el botón de uso del disco.
+- Fuera de casa no se bajan solas las imágenes de más de 2 MB para la miniatura, y así no gastan tus datos.
+- El botón Encender de tus equipos es ahora un icono de encendido.
+- El puntero cambia a la mano sobre todo lo que se puede pulsar: pestañas, botones, barra lateral, ruta, cabeceras de columnas, marcadores, menús e interruptores. Los archivos solo la muestran si tienes puesto abrir con un clic.
+- Portapapeles compartido: los archivos que copias solo los puede pedir el equipo con el que lo compartes, no los demás de confianza.
+
 ## 1.3.6-beta.11 · 31 de diciembre de 2026
 
 Ferry desde fuera de casa.
