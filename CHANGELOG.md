@@ -2,6 +2,15 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.9 · 31 de diciembre de 2026
+
+Portapapeles compartido con tu PC, y la vista previa de sus archivos a la primera.
+
+- Al pulsar espacio sobre un archivo de tu PC, la vista previa se abre ya con el archivo, no vacía.
+- El archivo que seleccionas de tu PC se va bajando enseguida, así el espacio va al instante.
+- Sin nada seleccionado, el espacio no abre la vista previa.
+- Ajustes › Ferry › Portapapeles compartido: lo que copias en el Mac lo pegas en tu PC y al revés. Texto e imágenes al momento; los archivos se copian al pegarlos en Rusty Finder. Eliges con qué equipos.
+
 ## 1.3.6-beta.8 · 31 de diciembre de 2026
 
 Archivos de tu PC con vista previa, y abrir carpetas con un clic.
