@@ -2,6 +2,13 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.24
+
+- **Ferry se vuelve a conectar solo al cambiar de red.** Al salir de casa, un equipo podía seguir como «No conectado» hasta cerrar y abrir la app, aunque contestara.
+- **Reconectar**: un botón en la página de Ferry y en la del equipo que falta, y en sus menús. Empieza las conexiones de nuevo, sin cortar lo que se esté enviando o copiando.
+- Mientras lo intenta, el punto se pone amarillo y pone «Conectando…».
+- Enviar y emparejar prueban todas las direcciones del equipo casi a la vez, no una tras otra.
+
 ## 1.3.6-beta.23
 
 Zoom, grupos y vista previa, como en el Finder.
