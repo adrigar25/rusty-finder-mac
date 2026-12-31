@@ -2,6 +2,11 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.27
+
+- **Ratón compartido**: el puntero del Mac se esconde al pasar al otro equipo, y ya no se queda a la vista en el borde ni en medio de la pantalla.
+- Menos tirones: macOS ya no frena la app cuando hay otra delante, ni para el ratón un momento al volver.
+
 ## 1.3.6-beta.26
 
 - **Ratón y teclado compartidos**: la app pide sola el permiso de Accesibilidad si falta, el botón «Permitir…» abre la pantalla exacta de Ajustes del Sistema, y empieza a funcionar en cuanto lo das, sin reiniciar.
