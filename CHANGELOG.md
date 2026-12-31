@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.26
+
+- **Ratón y teclado compartidos**: la app pide sola el permiso de Accesibilidad si falta, el botón «Permitir…» abre la pantalla exacta de Ajustes del Sistema, y empieza a funcionar en cuanto lo das, sin reiniciar.
+
 ## 1.3.6-beta.25
 
 - **Ratón y teclado compartidos** (Configuración › Ferry, apagado de serie): lleva el puntero más allá del borde y sigue en tu otro equipo, y el teclado con él. En los dos sentidos, y también desde fuera de casa. El otro equipo tiene que tener también una versión que lo traiga.
