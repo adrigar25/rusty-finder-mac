@@ -2,6 +2,16 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.14 · 31 de diciembre de 2026
+
+Una página para Ferry y otra para cada equipo.
+
+- Al pulsar «Ferry» en la barra lateral se ven tus dispositivos y los que hay cerca, con su estado. La flecha del lado sigue plegando la sección.
+- Al pulsar un equipo se abre su página: si está conectado y a qué velocidad, enviarle archivos o carpetas, lo que has recibido de él y sus archivos. Los discos de un PC salen en grande, uno al lado de otro. Si no se pueden ver, dice por qué.
+- Si el otro equipo ya no tiene este Mac emparejado, lo dice y sale el botón de emparejar.
+- En la barra lateral, un equipo conectado lleva un punto verde junto a su nombre, y los tres puntos quedan alineados.
+- El estado de los equipos se comprueba cada 4 segundos mientras miras estas páginas.
+
 ## 1.3.6-beta.13 · 31 de diciembre de 2026
 
 Tus repositorios de GitHub, en la barra lateral.
