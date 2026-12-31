@@ -2,6 +2,15 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.18
+
+Abrir Claude en otro equipo.
+
+- La página de cada equipo y su menú tienen «Abrir Claude», que lo abre en ese equipo.
+- Los botones de la página de un equipo tienen icono y título debajo. En Configuración › Ferry puedes hacer que el título salga solo al pasar el ratón.
+- «Abrir Claude» solo sale si el otro equipo está conectado, tiene Claude instalado y permite que lo apagues desde aquí. En el PC hace falta Rusty Explorer 1.0.5.
+- Para abrir Claude en este Mac desde otro equipo se usa el mismo permiso que para apagarlo: Configuración › Ferry. Está desactivado de fábrica.
+
 ## 1.3.6-beta.17 · 31 de diciembre de 2026
 
 Portapapeles compartido fuera de Rusty Finder.
