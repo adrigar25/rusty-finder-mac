@@ -2,6 +2,14 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.25
+
+- **Ratón y teclado compartidos** (Configuración › Ferry, apagado de serie): lleva el puntero más allá del borde y sigue en tu otro equipo, y el teclado con él. En los dos sentidos, y también desde fuera de casa. El otro equipo tiene que tener también una versión que lo traiga.
+- Un plano con las pantallas de los dos equipos, para arrastrarlas a donde las tienes. Lo que muevas en uno cambia en el otro.
+- Ctrl+Alt+Esc trae siempre de vuelta el puntero.
+- El Ctrl de un PC hace de ⌘ en el Mac, y se puede quitar.
+- Necesita el permiso de Accesibilidad de macOS.
+
 ## 1.3.6-beta.24
 
 - **Ferry se vuelve a conectar solo al cambiar de red.** Al salir de casa, un equipo podía seguir como «No conectado» hasta cerrar y abrir la app, aunque contestara.
