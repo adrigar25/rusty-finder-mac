@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.28
+
+- **Ratón compartido**: el puntero se mueve más seguido cuando la wifi va a saltos. Los clics y las teclas siguen llegando al momento.
+
 ## 1.3.6-beta.27
 
 - **Ratón compartido**: el puntero del Mac se esconde al pasar al otro equipo, y ya no se queda a la vista en el borde ni en medio de la pantalla.
