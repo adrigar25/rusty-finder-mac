@@ -2,6 +2,18 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.19
+
+La puerta de casa, a la vista.
+
+- Con «Usar desde fuera de casa» encendido, ves cómo está el equipo que comparte la red de tu casa en Tailscale: conectado, encendido con Tailscale cerrado, o sin conexión y cuándo se vio por última vez.
+- Sale en la página de cada equipo que se pueda encender, en la lista de equipos de Ferry y en Configuración › Ferry.
+- Si se desconecta mientras estás en casa, te avisa con una notificación, para que puedas arreglarlo antes de salir.
+- Al hacer clic derecho en un archivo, «Enviar con AirDrop…» tiene su propia opción, fuera de «Enviar con Ferry».
+- El menú «Compartir» incluye tus equipos de Ferry cercanos o conectados, para enviarles archivos con un clic.
+- Si pones Rusty Finder para que se abra al iniciar sesión, ahora se abre sin ventana y con Ferry activo. La ventana sale al pulsar su icono en el Dock.
+- Que está encendido con Tailscale cerrado solo se sabe estando en casa, y con equipos Android TV.
+
 ## 1.3.6-beta.18
 
 Abrir Claude en otro equipo.
