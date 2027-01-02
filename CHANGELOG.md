@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.41
+
+- **Clic derecho en un equipo** de la barra lateral: «Configuración de X…» abre directamente su página de ajustes.
+
 ## 1.3.6-beta.40
 
 - **Ferry, todo por dispositivo**: el portapapeles y el ratón y teclado compartidos se encienden en la página de cada dispositivo; los interruptores generales desaparecen, como en el Explorer. Cada tarjeta de dispositivo lleva el botón «Configuración…», además de abrirse al pulsarla.
