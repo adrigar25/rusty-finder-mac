@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.35
+
+- **Página del repositorio** (GitHub › Abrir, o «Página del repositorio» en la barra de rama): la rama y su desplegable, bajar y subir con lo pendiente, los archivos cambiados con casillas, la caja del commit con «Guardar commit» y «Guardar y subir», las pull requests abiertas con botón de nueva, y los últimos commits. «Abrir los archivos» lleva a la carpeta.
+
 ## 1.3.6-beta.34
 
 - **Dos punteros de verdad**: sin «Un solo puntero», el ratón del otro equipo es una segunda flecha con un punto azul que se mueve sola y no toca el puntero del Mac. Al hacer clic o usar la rueda, el puntero del Mac salta a ella y vuelve al soltar. No hay efecto de pasar por encima bajo esa flecha.
