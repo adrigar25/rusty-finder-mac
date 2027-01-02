@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.34
+
+- **Dos punteros de verdad**: sin «Un solo puntero», el ratón del otro equipo es una segunda flecha con un punto azul que se mueve sola y no toca el puntero del Mac. Al hacer clic o usar la rueda, el puntero del Mac salta a ella y vuelve al soltar. No hay efecto de pasar por encima bajo esa flecha.
+
 ## 1.3.6-beta.33
 
 - **Un solo puntero para los dos** solo se ofrece y se usa con equipos cuya versión lo entiende; con una antigua, el ratón cruza como siempre.
