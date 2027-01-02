@@ -2,6 +2,11 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.29
+
+- **Un solo puntero para los dos** (Configuración › Ferry, en cada equipo, apagado de serie): los dos ratones y los dos teclados funcionan donde esté el puntero. Se enciende en uno y cambia en los dos. El otro equipo necesita también una versión que lo traiga.
+- El ratón del otro equipo sigue moviéndose aquí con un menú o un aviso de Rusty Finder abierto.
+
 ## 1.3.6-beta.28
 
 - **Ratón compartido**: el puntero se mueve más seguido cuando la wifi va a saltos. Los clics y las teclas siguen llegando al momento.
