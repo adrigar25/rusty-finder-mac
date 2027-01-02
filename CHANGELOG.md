@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.31
+
+- **Ratón compartido**: el ratón del otro equipo no pasa al Mac si tiene la pantalla dormida o bloqueada, así que ya no lo despierta.
+
 ## 1.3.6-beta.30
 
 - **Ratón compartido**: al volver al Mac, el puntero entra unos puntos dentro de la pantalla en vez de quedarse pegado al borde, de donde el menor movimiento lo devolvía al PC.
