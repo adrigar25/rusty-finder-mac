@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.38
+
+- **Canal para pasar ventanas** (preparación): Rusty Finder sirve el canal local por el que vuestros programas en Rust, como SpotiRust, pasarán una ventana al otro equipo al arrastrarla por el borde. En la página de cada dispositivo, un interruptor por programa, apagado de serie. El tramo entre equipos llega con la siguiente versión de la conexión compartida; hasta entonces el programa recibe «esta versión todavía no puede pasar ventanas».
+
 ## 1.3.6-beta.37
 
 - **Dos punteros**: la segunda flecha lleva una etiqueta azul con el nombre del equipo dueño del ratón.
