@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.44
+
+- **Dos punteros**: la etiqueta va más pegada a la flecha. En la configuración del dispositivo, «Cómo se distingue el puntero del otro equipo»: etiqueta, punto, flecha de color o nada. Y los programas reaccionan a la segunda flecha: si tu ratón lleva más de medio segundo quieto, el puntero de verdad acompaña al del otro equipo (resaltados, manita); al mover el tuyo, vuelve a donde estaba.
+
 ## 1.3.6-beta.43
 
 - **Segunda flecha**: sin el punto azul; solo la flecha y la píldora con el nombre del equipo («Otro equipo» si no lo dice).
