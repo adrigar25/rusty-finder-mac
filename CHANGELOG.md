@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.40
+
+- **Ferry, todo por dispositivo**: el portapapeles y el ratón y teclado compartidos se encienden en la página de cada dispositivo; los interruptores generales desaparecen, como en el Explorer. Cada tarjeta de dispositivo lleva el botón «Configuración…», además de abrirse al pulsarla.
+
 ## 1.3.6-beta.39
 
 - **Configuración › Ferry, como en Windows**: una sola lista «Dispositivos», con los vinculados y los de cerca, en tarjetas que se pulsan enteras para abrir su página; «Buscar de nuevo» y «Dejarme ver 10 minutos» son botones junto al título. La prueba de velocidad y el emparejar pasan a la página de cada dispositivo.
