@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.33
+
+- **Un solo puntero para los dos** solo se ofrece y se usa con equipos cuya versión lo entiende; con una antigua, el ratón cruza como siempre.
+
 ## 1.3.6-beta.32
 
 - **Ratón compartido**: la pantalla bloqueada se comprueba en el momento en que llega el ratón del otro equipo, no con un aviso guardado que podía quedarse antiguo, y el registro dice por qué se rechaza una entrada.
