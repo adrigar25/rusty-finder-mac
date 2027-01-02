@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.43
+
+- **Segunda flecha**: sin el punto azul; solo la flecha y la píldora con el nombre del equipo («Otro equipo» si no lo dice).
+
 ## 1.3.6-beta.42
 
 - **Dos punteros**: el ratón del Mac ya sale hacia el otro equipo aunque la flecha de ese equipo esté aparcada aquí (antes se quedaba); la flecha vuelve a su casa primero. La etiqueta de la segunda flecha es ahora idéntica a la de Windows: píldora azul con el nombre del equipo, punto azul bajo la flecha.
