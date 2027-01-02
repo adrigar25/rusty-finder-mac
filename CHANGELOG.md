@@ -2,6 +2,11 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.30
+
+- **Ratón compartido**: al volver al Mac, el puntero entra unos puntos dentro de la pantalla en vez de quedarse pegado al borde, de donde el menor movimiento lo devolvía al PC.
+- **Suspender desde el otro equipo** es inmediato; reiniciar y apagar avisan 5 segundos, como en Windows.
+
 ## 1.3.6-beta.29
 
 - **Un solo puntero para los dos** (Configuración › Ferry, en cada equipo, apagado de serie): los dos ratones y los dos teclados funcionan donde esté el puntero. Se enciende en uno y cambia en los dos. El otro equipo necesita también una versión que lo traiga.
