@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.37
+
+- **Dos punteros**: la segunda flecha lleva una etiqueta azul con el nombre del equipo dueño del ratón.
+
 ## 1.3.6-beta.36
 
 - **Configuración por dispositivo**: Configuración › Ferry deja lo del equipo y la lista «Dispositivos vinculados»; cada uno tiene su página con lo que se comparte entre los dos (portapapeles, ratón y teclado, un solo puntero, pantallas, Ctrl/⌘) y lo que puede hacer en este Mac (ver archivos; suspender, reiniciar y apagar), y «Olvidar». Ver archivos y apagar pasan a ser por dispositivo: lo que estaba encendido para todos queda para los vinculados de ahora.
