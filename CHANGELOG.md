@@ -2,6 +2,10 @@
 
 La versión más nueva, arriba. Rusty Finder es una versión modificada de [rustyfiles](https://github.com/gelenmedya/rustyfiles) (MIT); sus novedades propias están en su repositorio.
 
+## 1.3.6-beta.32
+
+- **Ratón compartido**: la pantalla bloqueada se comprueba en el momento en que llega el ratón del otro equipo, no con un aviso guardado que podía quedarse antiguo, y el registro dice por qué se rechaza una entrada.
+
 ## 1.3.6-beta.31
 
 - **Ratón compartido**: el ratón del otro equipo no pasa al Mac si tiene la pantalla dormida o bloqueada, así que ya no lo despierta.
